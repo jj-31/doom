@@ -1,0 +1,21 @@
+openapi: "3.1.0"
+info:
+  title: "doom API"
+  description: "doom API"
+  version: "1.0.0"
+servers:
+  - url: "https://doom"
+paths:
+  /:
+    get:
+      description: ""
+      responses:
+        "200":
+          description: "OK"
+          content:
+            text/plain:
+              schema:
+                type: "string"
+              examples:
+                Example#1:
+                  value: "Hello World!"

@@ -18,6 +18,10 @@ dependencies {
     implementation(libs.ktor.server.config.yaml)
     testImplementation(libs.ktor.server.test.host)
     testImplementation(libs.kotlin.test.junit)
+    implementation ("org.mongodb:mongodb-driver-sync:4.7.0")
+    implementation(platform("org.mongodb:mongodb-driver-bom:5.6.1"))
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-core:1.6.0")
+    implementation("org.mongodb:bson-kotlinx")
 }
 
 kotlin {
